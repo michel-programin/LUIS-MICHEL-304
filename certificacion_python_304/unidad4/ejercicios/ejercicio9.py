@@ -1,0 +1,9 @@
+"""calcular el area de un rentangulo"""
+import unittest
+def area_rectangulo(base,altura):
+    return base * altura
+class PruebaArea (unittest.TestCase):
+def test_area_rectangulo(self):
+    self.assertEqual(area_rectangulo(6,7),67)
+def test_altura_cero(self):
+    self.asser
